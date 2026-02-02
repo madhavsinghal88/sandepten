@@ -66,12 +66,10 @@ I'm a passionate full-stack developer who believes in crafting clean, efficient,
 
 ## 📊 GitHub Analytics
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sandepten&theme=tokyonight&hide_border=true" />
-  
-  <img src="https://github-readme-stats.vercel.app/api?username=sandepten&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
-</div>
-
+<p align="center">
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=sandepten&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=sandepten&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 ## 🤝 Let's Connect
 
 <div align="center">
